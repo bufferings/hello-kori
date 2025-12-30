@@ -1,0 +1,37 @@
+{
+  "name": "hello-kori",
+  "version": "1.0.0",
+  "description": "A simple TODO API built with Kori framework",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "typecheck": "tsc",
+    "lint": "oxlint",
+    "format": "oxfmt --write",
+    "format:check": "oxfmt --check",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "@korix/kori": "^0.4.0",
+    "@korix/nodejs-server": "^0.4.0",
+    "@korix/openapi-swagger-ui-plugin": "^0.4.0",
+    "@korix/std-schema-adapter": "^0.4.0",
+    "@korix/std-schema-openapi-plugin": "^0.4.0",
+    "@standard-schema/spec": "^1.1.0",
+    "kysely": "^0.27.6",
+    "pg": "^8.16.3",
+    "zod": "^4.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.27",
+    "@types/pg": "^8.16.0",
+    "oxfmt": "^0.21.0",
+    "oxlint": "^1.36.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vitest": "^1.6.1"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
